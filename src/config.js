@@ -1,9 +1,4 @@
-
-// API bağlantı adresi
-export const API_URL =
-  import.meta.env.VITE_API_URL ||
-  "http://localhost:3000/api";
-
+export const API_URL = "https://bpr103-odev2-api-260053023.onrender.com/api";
 // Proje bilgileri
 export const PROJE = {
   ad: "Şam Beach",
